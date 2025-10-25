@@ -1,0 +1,1560 @@
+{
+    "metadata": {
+        "source": "Rappler",
+        "topic": "Class Suspensions",
+        "scraped_at": "2025-09-10 12:24:30",
+        "total_articles": 155
+    },
+    "articles": [
+        {
+            "title": "[Walang Pasok] Class suspensions, Tuesday, August 26, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-26-2025/",
+            "story_id": "class-suspensions-walang-pasok-august-26-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-08-25",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:30",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Friday, August 22, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-22-2025/",
+            "story_id": "class-suspensions-walang-pasok-august-22-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-08-22",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "Woke up to suspended classes? Here are easy (and nostalgic) bites",
+            "url": "https://www.rappler.com/brandrap/online-finds-deals/class-suspension-nostalgic-filipino-snacks/",
+            "story_id": "class-suspension-nostalgic-filipino-snacks",
+            "subsection": "CHECKTHISOUT",
+            "publish_date": "2025-08-06",
+            "image_url": "https://www.rappler.com/tachyon/2025/08/Rappler-Nostalgic-Bites-header.jpeg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Friday, August 1, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-1-2025/",
+            "story_id": "class-suspensions-walang-pasok-august-1-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-31",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Thursday, July 31, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-31-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-31-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-30",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Wednesday, July 30, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-30-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-30-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-30",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Tuesday, July 29, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-29-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-29-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-28",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Monday, July 28, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-28-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-28-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-27",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Local governments urged to communicate class suspensions better",
+            "url": "https://www.rappler.com/moveph/walang-pasok-local-governments-communicate-class-suspensions-better/",
+            "story_id": "walang-pasok-local-governments-communicate-class-suspensions-better",
+            "subsection": "MOVEPH",
+            "publish_date": "2025-07-24",
+            "image_url": "https://www.rappler.com/tachyon/2025/07/photo_2025-07-24-12.46.13.jpeg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:23:31",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Friday, July 25, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-25-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-25-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-24",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Thursday, July 24, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-24-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-24-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-23",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Wednesday, July 23, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-23-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-23-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-22",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Tuesday, July 22, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-22-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-22-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-21",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Monday, July 21, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-21-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-21-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-20",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Saturday, July 19, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-19-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-19-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-19",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Friday, July 18, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-18-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-18-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-17",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Thursday, July 17, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-17-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-17-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-16",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Thursday, July 10, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-10-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-10-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-10",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Wednesday, July 9, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-9-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-9-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-09",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:35",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Monday, July 7, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-7-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-7-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-07",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:38",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Friday, July 4, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-4-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-4-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-03",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:38",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Thursday, July 3, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-3-2025/",
+            "story_id": "class-suspensions-walang-pasok-july-3-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-07-03",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:38",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Monday, March 24, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-march-24-2025/",
+            "story_id": "class-suspensions-walang-pasok-march-24-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-03-23",
+            "image_url": "https://www.rappler.com/tachyon/2023/10/walang-pasok-transport-strike-2.jpg?resize=257%2C257&crop=237px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:23:38",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Friday, March 7, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-march-7-2025/",
+            "story_id": "class-suspensions-walang-pasok-march-7-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-03-06",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-3.jpg?resize=257%2C257&crop=422px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:39",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Tuesday, March 4, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-march-4-2025/",
+            "story_id": "class-suspensions-walang-pasok-march-4-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-03-04",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-2.jpg?resize=257%2C257&crop=422px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:39",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Monday, March 3, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-march-3-2025/",
+            "story_id": "class-suspensions-walang-pasok-march-3-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-03-03",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-1.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:39",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, EDSA anniversary, February 25, 2025",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-edsa-anniversary-february-25-2025/",
+            "story_id": "class-suspensions-walang-pasok-edsa-anniversary-february-25-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-02-20",
+            "image_url": "https://www.rappler.com/tachyon/2025/02/walang-pasok-edsa-anniv.jpg?resize=257%2C257&crop=281px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:23:39",
+            "method": "selenium"
+        },
+        {
+            "title": "‘Walang pasok’ in disaster-prone Philippines causes ‘significant learning losses’",
+            "url": "https://www.rappler.com/philippines/impact-disasters-class-suspensions-learning-losses-edcom-2-report/",
+            "story_id": "impact-disasters-class-suspensions-learning-losses-edcom-2-report",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-01-28",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/paeng-aftermath-wakas-elementary-school-cavite-october-31-2022-005.jpg?resize=257%2C257&crop=227px%2C0px%2C933px%2C933px",
+            "scraped_at": "2025-09-10 12:23:39",
+            "method": "selenium"
+        },
+        {
+            "title": "Gov’t work, classes suspended in Manila, Pasay, Davao City on January 13 for Iglesia Ni Cristo rally",
+            "url": "https://www.rappler.com/philippines/walang-pasok-government-work-class-suspensions-iglesia-ni-cristo-rally-january-13-2025/",
+            "story_id": "walang-pasok-government-work-class-suspensions-iglesia-ni-cristo-rally-january-13-2025",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2025-01-10",
+            "image_url": "https://www.rappler.com/tachyon/2022/07/iglesia-ni-cristo-quezon-city-20150723.jpg?resize=257%2C257&crop=24px%2C0px%2C427px%2C427px",
+            "scraped_at": "2025-09-10 12:23:39",
+            "method": "selenium"
+        },
+        {
+            "title": "DepEd revises class and work suspension guidelines for public schools",
+            "url": "https://www.rappler.com/philippines/department-education-order-revised-guidelines-class-work-suspension-schools-disasters-december-2024/",
+            "story_id": "department-education-order-revised-guidelines-class-work-suspension-schools-disasters-december-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-12-27",
+            "image_url": "https://www.rappler.com/tachyon/2023/08/manila-flood-habagat-goring-august-31-2023-002-scaled.jpg?resize=257%2C257&crop=429px%2C0px%2C1707px%2C1707px",
+            "scraped_at": "2025-09-10 12:23:42",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Monday, December 2, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-december-2-2024/",
+            "story_id": "class-suspensions-walang-pasok-december-2-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-12-01",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:42",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Tuesday, November 19, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-19-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-19-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-18",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:42",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Monday, November 18, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-18-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-18-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-17",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:42",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Friday, November 15, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-15-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-15-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-14",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:42",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Thursday, November 14, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-14-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-14-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-13",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:43",
+            "method": "selenium"
+        },
+        {
+            "title": "[Walang Pasok] Class suspensions, Wednesday, November 13, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-13-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-13-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-12",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:43",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, November 12, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-12-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-12-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-11",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:43",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, November 11, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-11-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-11-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-10",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:43",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, November 8, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-8-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-8-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-07",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:43",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, November 7, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-7-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-7-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-06",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, November 6, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-6-2024/",
+            "story_id": "class-suspensions-walang-pasok-november-6-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-11-05",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, October 31, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-31-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-31-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-30",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, October 30, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-30-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-30-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-29",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, October 29, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-29-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-29-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-28",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "Palace suspends gov’t work, classes in Luzon on October 25",
+            "url": "https://www.rappler.com/philippines/luzon/malacanang-suspends-classes-government-work-october-25-2024/",
+            "story_id": "malacanang-suspends-classes-government-work-october-25-2024",
+            "subsection": "LUZON",
+            "publish_date": "2024-10-24",
+            "image_url": "https://www.rappler.com/tachyon/2024/10/Batangas-Kristine-flood.jpg?resize=257%2C257&crop=103px%2C0px%2C728px%2C728px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, October 25, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-25-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-25-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-24",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "Palace suspends gov’t work, classes in Luzon for second straight day",
+            "url": "https://www.rappler.com/philippines/luzon/malacanang-suspends-classes-government-work-october-24-2024/",
+            "story_id": "malacanang-suspends-classes-government-work-october-24-2024",
+            "subsection": "LUZON",
+            "publish_date": "2024-10-23",
+            "image_url": "https://www.rappler.com/tachyon/2024/10/Bicol-Nad1-scaled.jpg?resize=257%2C257&crop=414px%2C0px%2C1920px%2C1920px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, October 24, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-24-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-24-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-23",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "Ahead of Undas 2024, gov’t work, classes suspended from noon on October 31",
+            "url": "https://www.rappler.com/philippines/government-work-classes-suspended-starting-noon-october-31-2024/",
+            "story_id": "government-work-classes-suspended-starting-noon-october-31-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-23",
+            "image_url": "https://www.rappler.com/tachyon/2023/10/passengers-bus-terminal-undas-bske-october-26-2023-002-scaled.jpg?resize=257%2C257&crop=449px%2C0px%2C1707px%2C1707px",
+            "scraped_at": "2025-09-10 12:23:46",
+            "method": "selenium"
+        },
+        {
+            "title": "Malacañang suspends classes, gov’t work in Luzon for October 23",
+            "url": "https://www.rappler.com/philippines/luzon/malacanang-suspends-classes-government-work-october-23-2024/",
+            "story_id": "malacanang-suspends-classes-government-work-october-23-2024",
+            "subsection": "LUZON",
+            "publish_date": "2024-10-22",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:49",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, October 23, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-23-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-23-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-22",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:49",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, October 22, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-22-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-22-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-21",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:49",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, October 21, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-21-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-21-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-21",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:49",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, October 2, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-2-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-2-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-10-02",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:49",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, October 1, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-1-2024/",
+            "story_id": "class-suspensions-walang-pasok-october-1-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-30",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:49",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, September 30, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-30-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-30-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-29",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:50",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, September 20, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-20-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-20-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-19",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:50",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, September 19, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-19-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-19-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-18",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:50",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, September 18, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-18-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-18-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-17",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:50",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, September 17, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-17-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-17-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-16",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, September 16, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-16-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-16-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-15",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, September 13, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-13-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-13-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-12",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, September 9, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-9-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-9-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-09",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "AI-yos mayor? Baguio students wax lyrical using AI to beg for class suspensions",
+            "url": "https://www.rappler.com/philippines/baguio-students-use-ai-beg-class-suspensions/",
+            "story_id": "baguio-students-use-ai-beg-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-06",
+            "image_url": "https://www.rappler.com/tachyon/2024/09/rain-ai-baguio-sep-6-2024.png?resize=257%2C257&crop=311px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, September 6, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-6-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-6-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-05",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, September 5, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-5-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-5-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-04",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, September 4, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-4-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-4-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-03",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, September 3, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-3-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-3-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-02",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, September 2, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-2-2024/",
+            "story_id": "class-suspensions-walang-pasok-september-2-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-09-01",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:53",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, August 29, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-29-2024/",
+            "story_id": "class-suspensions-walang-pasok-august-29-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-08-29",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:56",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, August 28, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-28-2024/",
+            "story_id": "class-suspensions-walang-pasok-august-28-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-08-28",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:56",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, August 21, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-21-2024/",
+            "story_id": "class-suspensions-walang-pasok-august-21-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-08-20",
+            "image_url": "https://www.rappler.com/tachyon/2024/08/walang-pasok-taal-volcano-003.jpg?resize=257%2C257&crop=411px%2C0px%2C1053px%2C1053px",
+            "scraped_at": "2025-09-10 12:23:56",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, August 20, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-20-2024/",
+            "story_id": "class-suspensions-walang-pasok-august-20-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-08-19",
+            "image_url": "https://www.rappler.com/tachyon/2024/08/walang-pasok-taal-volcano-002.jpg?resize=257%2C257&crop=283px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:23:56",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, August 19, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-19-2024/",
+            "story_id": "class-suspensions-walang-pasok-august-19-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-08-19",
+            "image_url": "https://www.rappler.com/tachyon/2024/08/walang-pasok-taal-volcano-001.jpg?resize=257%2C257&crop=431px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:56",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, July 29, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-29-2024/",
+            "story_id": "class-suspensions-walang-pasok-july-29-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-07-29",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:56",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, July 26, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-26-2024/",
+            "story_id": "class-suspensions-walang-pasok-july-26-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-07-25",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:57",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, July 25, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-25-2024/",
+            "story_id": "class-suspensions-walang-pasok-july-25-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-07-24",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:57",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, July 24, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-24-2024/",
+            "story_id": "class-suspensions-walang-pasok-july-24-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-07-23",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:57",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, July 23, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-23-2024/",
+            "story_id": "class-suspensions-walang-pasok-july-23-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-07-23",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:23:57",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, July 22, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-22-2024/",
+            "story_id": "class-suspensions-walang-pasok-july-22-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-07-22",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: QC classes suspended for SONA 2024",
+            "url": "https://www.rappler.com/philippines/metro-manila/quezon-city-classes-suspended-sona-2024/",
+            "story_id": "quezon-city-classes-suspended-sona-2024",
+            "subsection": "METRO MANILA",
+            "publish_date": "2024-07-21",
+            "image_url": "https://www.rappler.com/tachyon/2024/07/SONA-WALANG-PASOK.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "[Rappler Investigates] It’s too darn hot!",
+            "url": "https://www.rappler.com/voices/newsletters/land-transportation-office-class-suspensions-alden-delvo/",
+            "story_id": "land-transportation-office-class-suspensions-alden-delvo",
+            "subsection": "NEWSLETTERS",
+            "publish_date": "2024-05-02",
+            "image_url": "https://www.rappler.com/tachyon/2024/05/too-darn-hot-may-2-2024.jpg?resize=257%2C257&crop=310px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, May 2, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-may-2-2024/",
+            "story_id": "class-suspensions-walang-pasok-may-2-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-05-01",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-3.jpg?resize=257%2C257&crop=422px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, April 26, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-26-2024/",
+            "story_id": "class-suspensions-walang-pasok-april-26-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-04-25",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-2.jpg?resize=257%2C257&crop=422px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, April 25, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-25-2024/",
+            "story_id": "class-suspensions-walang-pasok-april-25-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-04-24",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-1.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, April 24, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-24-2024/",
+            "story_id": "class-suspensions-walang-pasok-april-24-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-04-23",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-5.jpg?resize=257%2C257&crop=300px%2C0px%2C770px%2C770px",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, April 5, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-5-2024/",
+            "story_id": "class-suspensions-walang-pasok-april-5-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-04-04",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-4.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:00",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, April 4, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-4-2024/",
+            "story_id": "class-suspensions-walang-pasok-april-4-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-04-03",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-3.jpg?resize=257%2C257&crop=422px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:01",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, April 3, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-3-2024/",
+            "story_id": "class-suspensions-walang-pasok-april-3-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-04-02",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-2.jpg?resize=257%2C257&crop=422px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:01",
+            "method": "selenium"
+        },
+        {
+            "title": "Extreme heat push class suspensions in Visayas | The wRap",
+            "url": "https://www.rappler.com/video/daily-wrap/april-1-2024/",
+            "story_id": "april-1-2024",
+            "subsection": "DAILY WRAP",
+            "publish_date": "2024-04-01",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/the-wrap-april-1-2024.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:03",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, April 2, 2024",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-2-2024/",
+            "story_id": "class-suspensions-walang-pasok-april-2-2024",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2024-04-01",
+            "image_url": "https://www.rappler.com/tachyon/2024/04/walang-pasok-tag-init-summer-1.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:03",
+            "method": "selenium"
+        },
+        {
+            "title": "Soaring temperatures force class suspensions again in Western Visayas",
+            "url": "https://www.rappler.com/philippines/visayas/soaring-temperatures-force-class-suspensions-april-1-2024/",
+            "story_id": "soaring-temperatures-force-class-suspensions-april-1-2024",
+            "subsection": "VISAYAS",
+            "publish_date": "2024-04-01",
+            "image_url": "https://www.rappler.com/tachyon/2024/03/sun-summer-shutterstock-scaled.jpg?resize=257%2C257&crop=474px%2C0px%2C1648px%2C1648px",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "Bomb scare disrupts work, classes in Zambales, Bataan",
+            "url": "https://www.rappler.com/philippines/luzon/bomb-scare-disrupts-work-classes-zambales-bataan-february-12-2024/",
+            "story_id": "bomb-scare-disrupts-work-classes-zambales-bataan-february-12-2024",
+            "subsection": "LUZON",
+            "publish_date": "2024-02-12",
+            "image_url": "https://www.rappler.com/tachyon/2023/04/sim-registration-cybercrime-investigation-coordinating-center-april-19-2023-005.jpg?resize=257%2C257&crop=428px%2C0px%2C1333px%2C1333px",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, December 18, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-december-18-2023/",
+            "story_id": "class-suspensions-walang-pasok-december-18-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-12-18",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions in Mindanao for post-earthquake safety checks",
+            "url": "https://www.rappler.com/philippines/mindanao/class-suspensions-walang-pasok-mindanao-earthquake-safety-checks-december-2023/",
+            "story_id": "class-suspensions-walang-pasok-mindanao-earthquake-safety-checks-december-2023",
+            "subsection": "MINDANAO",
+            "publish_date": "2023-12-05",
+            "image_url": "https://www.rappler.com/tachyon/2023/12/walang-pasok-earthquake.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, November 17, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-november-17-2023/",
+            "story_id": "class-suspensions-walang-pasok-november-17-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-11-17",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, October 16, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-16-2023/",
+            "story_id": "class-suspensions-walang-pasok-october-16-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-10-15",
+            "image_url": "https://www.rappler.com/tachyon/2023/10/walang-pasok-transport-strike-2.jpg?resize=257%2C257&crop=237px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, September 22, 2023",
+            "url": "https://www.rappler.com/philippines/luzon/class-suspensions-walang-pasok-september-22-2023/",
+            "story_id": "class-suspensions-walang-pasok-september-22-2023",
+            "subsection": "LUZON",
+            "publish_date": "2023-09-22",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "Taal smog: Students fall ill, Batangas, Cavite, Laguna suspend classes",
+            "url": "https://www.rappler.com/philippines/luzon/taal-volcano-smog-students-fall-ill-batangas-cavite-laguna-suspend-classes-september-22-2023/",
+            "story_id": "taal-volcano-smog-students-fall-ill-batangas-cavite-laguna-suspend-classes-september-22-2023",
+            "subsection": "LUZON",
+            "publish_date": "2023-09-22",
+            "image_url": "https://www.rappler.com/tachyon/2023/09/FB_IMG_1695317312299.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:04",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, September 6, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-6-2023/",
+            "story_id": "class-suspensions-walang-pasok-september-6-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-09-05",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, September 5, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-5-2023/",
+            "story_id": "class-suspensions-walang-pasok-september-5-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-09-04",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, September 4, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-4-2023/",
+            "story_id": "class-suspensions-walang-pasok-september-4-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-09-03",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, September 1, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-1-2023/",
+            "story_id": "class-suspensions-walang-pasok-september-1-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-08-31",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, August 31, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-31-2023/",
+            "story_id": "class-suspensions-walang-pasok-august-31-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-08-30",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, August 30, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-30-2023/",
+            "story_id": "class-suspensions-walang-pasok-august-30-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-08-29",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, August 29, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-29-2023/",
+            "story_id": "class-suspensions-walang-pasok-august-29-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-08-28",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, August 3, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-3-2023/",
+            "story_id": "class-suspensions-walang-pasok-august-3-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-08-03",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, August 2, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-2-2023/",
+            "story_id": "class-suspensions-walang-pasok-august-2-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-08-01",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:07",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, August 1, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-1-2023/",
+            "story_id": "class-suspensions-walang-pasok-august-1-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-08-01",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:08",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, July 31, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-31-2023/",
+            "story_id": "class-suspensions-walang-pasok-july-31-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-07-31",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:10",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, July 28, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-28-2023/",
+            "story_id": "class-suspensions-walang-pasok-july-28-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-07-27",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:10",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, July 27, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-27-2023/",
+            "story_id": "class-suspensions-walang-pasok-july-27-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-07-26",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, July 26, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-26-2023/",
+            "story_id": "class-suspensions-walang-pasok-july-26-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-07-25",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, July 25, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-july-25-2023/",
+            "story_id": "class-suspensions-walang-pasok-july-25-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-07-24",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, July 24, 2023",
+            "url": "https://www.rappler.com/philippines/philippines-class-suspensions-walang-pasok-july-24-2023/",
+            "story_id": "philippines-class-suspensions-walang-pasok-july-24-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-07-23",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "Marcos suspends classes, government work in NCR on July 24",
+            "url": "https://www.rappler.com/philippines/marcos-jr-suspends-classes-government-work-metro-manila-july-24-2023/",
+            "story_id": "marcos-jr-suspends-classes-government-work-metro-manila-july-24-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-07-22",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, May 31, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-may-31-2023/",
+            "story_id": "class-suspensions-walang-pasok-may-31-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-05-30",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, May 30, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-may-30-2023/",
+            "story_id": "class-suspensions-walang-pasok-may-30-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-05-29",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, May 29, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-may-29-2023/",
+            "story_id": "class-suspensions-walang-pasok-may-29-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-05-28",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:11",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, May 26, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-may-26-2023/",
+            "story_id": "class-suspensions-walang-pasok-may-26-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-05-25",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:14",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, April 12, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-april-12-2023/",
+            "story_id": "class-suspensions-walang-pasok-april-12-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-04-11",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:14",
+            "method": "selenium"
+        },
+        {
+            "title": "Occidental Mindoro suspends classes due to power outages",
+            "url": "https://www.rappler.com/philippines/luzon/class-suspensions-walang-pasok-occidental-mindoro-april-3-5-2023/",
+            "story_id": "class-suspensions-walang-pasok-occidental-mindoro-april-3-5-2023",
+            "subsection": "LUZON",
+            "publish_date": "2023-04-03",
+            "image_url": "https://www.rappler.com/tachyon/2023/04/USE-Mindoro.jpg?resize=257%2C257&crop=301px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:14",
+            "method": "selenium"
+        },
+        {
+            "title": "Continuous rain forces Davao Oriental mayors to call off classes",
+            "url": "https://www.rappler.com/philippines/mindanao/continuous-rain-forces-mayors-davao-oriental-call-off-classes-january-26-2023/",
+            "story_id": "continuous-rain-forces-mayors-davao-oriental-call-off-classes-january-26-2023",
+            "subsection": "MINDANAO",
+            "publish_date": "2023-01-26",
+            "image_url": "https://www.rappler.com/tachyon/2023/01/Mati-bad-weather-Davao-Oriental.jpg?resize=257%2C257&crop=69px%2C0px%2C367px%2C367px",
+            "scraped_at": "2025-09-10 12:24:14",
+            "method": "selenium"
+        },
+        {
+            "title": "Heavy rain forces Davao de Oro to suspend classes",
+            "url": "https://www.rappler.com/philippines/mindanao/heavy-rain-forces-davao-de-oro-suspend-classes/",
+            "story_id": "heavy-rain-forces-davao-de-oro-suspend-classes",
+            "subsection": "MINDANAO",
+            "publish_date": "2023-01-25",
+            "image_url": "https://www.rappler.com/tachyon/2023/01/Davao-de-Oro-flooding.jpg?resize=257%2C257&crop=117px%2C0px%2C540px%2C540px",
+            "scraped_at": "2025-09-10 12:24:15",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, January 19, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-january-19-2023/",
+            "story_id": "class-suspensions-walang-pasok-january-19-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-01-19",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-04.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:15",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, January 12, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-january-12-2023/",
+            "story_id": "class-suspensions-walang-pasok-january-12-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-01-11",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-03.jpg?resize=257%2C257&crop=417px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:15",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, January 6, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-january-6-2023/",
+            "story_id": "class-suspensions-walang-pasok-january-6-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-01-06",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-02.jpg?resize=257%2C257&crop=420px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:15",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, January 5, 2023",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-january-5-2023/",
+            "story_id": "class-suspensions-walang-pasok-january-5-2023",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2023-01-05",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:15",
+            "method": "selenium"
+        },
+        {
+            "title": "Manila suspends classes, local gov’t work for Feast of the Black Nazarene",
+            "url": "https://www.rappler.com/philippines/metro-manila/manila-suspends-classes-local-government-work-feast-black-nazarene-january-9-2023/",
+            "story_id": "manila-suspends-classes-local-government-work-feast-black-nazarene-january-9-2023",
+            "subsection": "METRO MANILA",
+            "publish_date": "2023-01-04",
+            "image_url": "https://www.rappler.com/tachyon/2022/12/nazareno-thanksgiving-procession-december-31-2022-005.jpg?resize=257%2C257&crop=358px%2C0px%2C933px%2C933px",
+            "scraped_at": "2025-09-10 12:24:15",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Saturday, October 29, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-29-2022/",
+            "story_id": "class-suspensions-walang-pasok-october-29-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-10-29",
+            "image_url": "https://www.rappler.com/tachyon/2022/10/walang-pasok-new-orange-01.jpg?resize=257%2C257&crop=423px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:18",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, October 28, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-28-2022/",
+            "story_id": "class-suspensions-walang-pasok-october-28-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-10-27",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022-004.jpg?resize=257%2C257&crop=277px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:18",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Thursday, October 27, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-27-2022/",
+            "story_id": "class-suspensions-walang-pasok-october-27-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-10-27",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022-003.jpg?resize=257%2C257&crop=277px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, October 26, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-26-2022/",
+            "story_id": "class-suspensions-walang-pasok-october-26-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-10-25",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022-002.jpg?resize=257%2C257&crop=419px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, October 12, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-october-12-2022/",
+            "story_id": "class-suspensions-walang-pasok-october-12-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-10-11",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022.jpg?resize=257%2C257&crop=407px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, September 27, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-27-2022/",
+            "story_id": "class-suspensions-walang-pasok-september-27-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-09-26",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022-004.jpg?resize=257%2C257&crop=277px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "Malacañang suspends work in gov’t, classes in public schools on September 26",
+            "url": "https://www.rappler.com/philippines/luzon/malacanang-suspends-work-government-classes-public-schools-september-26-2022/",
+            "story_id": "malacanang-suspends-work-government-classes-public-schools-september-26-2022",
+            "subsection": "LUZON",
+            "publish_date": "2022-09-25",
+            "image_url": "https://www.rappler.com/tachyon/2022/08/school-opening-dry-run-manila-august-19-2022-002.jpg?resize=257%2C257&crop=0px%2C0px%2C933px%2C933px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, September 26, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-26-2022/",
+            "story_id": "class-suspensions-walang-pasok-september-26-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-09-25",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022-003.jpg?resize=257%2C257&crop=277px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, September 21, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-21-2022/",
+            "story_id": "class-suspensions-walang-pasok-september-21-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-09-21",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022-002.jpg?resize=257%2C257&crop=419px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, September 20, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-september-20-2022/",
+            "story_id": "class-suspensions-walang-pasok-september-20-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-09-20",
+            "image_url": "https://www.rappler.com/tachyon/2022/09/walang-pasok-2022.jpg?resize=257%2C257&crop=407px%2C0px%2C1080px%2C1080px",
+            "scraped_at": "2025-09-10 12:24:19",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, August 24, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-24-2022/",
+            "story_id": "class-suspensions-walang-pasok-august-24-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-08-23",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-3-landscape.jpg?resize=257%2C257&crop=282px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, August 23, 2022",
+            "url": "https://www.rappler.com/philippines/class-suspensions-walang-pasok-august-23-2022/",
+            "story_id": "class-suspensions-walang-pasok-august-23-2022",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-08-22",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-1280-lighthouse.png?resize=257%2C257&crop=282px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, April 11, 2022",
+            "url": "https://www.rappler.com/philippines/april-11-2022-walang-pasok-class-suspensions/",
+            "story_id": "april-11-2022-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-04-10",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-4-landscape.jpg?resize=257%2C257&crop=282px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "LIST: Class suspensions amid COVID-19 surge",
+            "url": "https://www.rappler.com/philippines/list-class-suspension-amid-surge-covid-19-cases/",
+            "story_id": "list-class-suspension-amid-surge-covid-19-cases",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2022-01-08",
+            "image_url": "https://www.rappler.com/tachyon/2022/01/medical-schools-face-to-face-classes-ls-2.jpg?resize=257%2C257&crop=99px%2C0px%2C720px%2C720px",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, October 12, 2021",
+            "url": "https://www.rappler.com/philippines/october-12-2021-walang-pasok-class-suspensions/",
+            "story_id": "october-12-2021-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2021-10-12",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-3-square.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, September 8, 2021",
+            "url": "https://www.rappler.com/philippines/september-8-2021-walang-pasok-class-suspensions/",
+            "story_id": "september-8-2021-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2021-09-08",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-4-square.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, September 7, 2021",
+            "url": "https://www.rappler.com/philippines/september-7-2021-walang-pasok-class-suspensions/",
+            "story_id": "september-7-2021-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2021-09-07",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-square-lighthouse.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, February 22, 2021",
+            "url": "https://www.rappler.com/philippines/february-22-2021-walang-pasok-class-suspensions/",
+            "story_id": "february-22-2021-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2021-02-22",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-square-lighthouse.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "Marikina suspends classes in all levels for a month",
+            "url": "https://www.rappler.com/philippines/walang-pasok-marikina-suspends-classes-all-levels-november-december-2020/",
+            "story_id": "walang-pasok-marikina-suspends-classes-all-levels-november-december-2020",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-11-16",
+            "image_url": "https://www.rappler.com/tachyon/2020/11/Flooding-SanMateo-Marikina-UlyssesPH-Nov12-2020-003.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Schools’ academic breaks, November 2020",
+            "url": "https://www.rappler.com/philippines/november-2020-academic-break-walang-pasok-class-suspensions/",
+            "story_id": "november-2020-academic-break-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-11-15",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-square-lighthouse.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:22",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Saturday, November 14, 2020",
+            "url": "https://www.rappler.com/philippines/november-14-2020-walang-pasok-class-suspensions/",
+            "story_id": "november-14-2020-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-11-13",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-3-square.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:25",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Friday, November 13, 2020",
+            "url": "https://www.rappler.com/philippines/november-13-2020-walang-pasok-class-suspensions/",
+            "story_id": "november-13-2020-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-11-12",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-4-square.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:25",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Wednesday, November 11, 2020",
+            "url": "https://www.rappler.com/philippines/november-11-2020-walang-pasok-class-suspensions/",
+            "story_id": "november-11-2020-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-11-11",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/generic-square-3.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:25",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Saturday, October 31, 2020",
+            "url": "https://www.rappler.com/philippines/october-31-2020-walang-pasok-class-suspensions/",
+            "story_id": "october-31-2020-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-10-30",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-3-square.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:26",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Tuesday, October 27, 2020",
+            "url": "https://www.rappler.com/philippines/october-27-2020-walang-pasok-class-suspensions/",
+            "story_id": "october-27-2020-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-10-26",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-20201026-4-square.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:26",
+            "method": "selenium"
+        },
+        {
+            "title": "#WalangPasok: Class suspensions, Monday, October 26, 2020",
+            "url": "https://www.rappler.com/philippines/october-26-2020-walang-pasok-class-suspensions/",
+            "story_id": "october-26-2020-walang-pasok-class-suspensions",
+            "subsection": "PHILIPPINE NEWS",
+            "publish_date": "2020-10-25",
+            "image_url": "https://www.rappler.com/tachyon/2020/10/walang-pasok-square-lighthouse.jpg?resize=257%2C257&crop_strategy=attention",
+            "scraped_at": "2025-09-10 12:24:26",
+            "method": "selenium"
+        }
+    ]
+}
